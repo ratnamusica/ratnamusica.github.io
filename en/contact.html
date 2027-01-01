@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact &amp; Booking — Suromondal | Ratna Sarkar</title>
+  <meta name="description" content="Ask for information or book Indian music lessons with Ratna Sarkar: a package of 5 Theory and 5 Practice lessons.">
+  <meta name="theme-color" content="#1e2a5e">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="it" href="../contatti.html">
+  <link rel="alternate" hreflang="en" href="contact.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mukta:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="../images/logo.svg" alt="" width="44" height="44">
+        <span class="brand-text"><span class="brand-name">Suromondal</span><span class="brand-tag">with Ratna Sarkar</span></span>
+      </a>
+      <div class="header-actions">
+        <nav id="site-nav" class="nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="singing-and-instruments.html">Singing &amp; Instruments</a></li>
+            <li><a href="styles.html">Styles</a></li>
+            <li><a href="music-therapy.html">Music Therapy</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <a href="../contatti.html" hreflang="it" lang="it" aria-label="Versione italiana">IT</a>
+          <span aria-current="true">EN</span>
+        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-text">
+        <p class="eyebrow">Contact</p>
+        <h1>Information &amp; booking</h1>
+        <p class="lead">Fill in the form to ask for information or to book your course. I will reply to arrange days and times together.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Contact form">
+      <div class="container contact-grid">
+        <aside class="contact-aside">
+          <div class="arch"><img src="../images/ratna-ritratto.jpg" alt="Ratna Sarkar smiling at the harmonium" width="1024" height="768" loading="lazy" style="object-position: 58% 40%;"></div>
+          <h2>How to book</h2>
+          <p>The booking package includes <strong>5 Theory lessons and 5 Practice lessons</strong> for the instrument or style you choose, at the level that suits you.</p>
+          <p class="muted">Lessons are by appointment, in person or online. For orientation and training in the styles, the path is built around your needs.</p>
+        </aside>
+
+        <form id="contact-form" class="form" data-email="tuoindirizzo@email.it" novalidate>
+          <fieldset>
+            <legend>Type of request</legend>
+            <div class="choice-group">
+              <label class="choice"><input type="radio" name="tipo" value="info" checked><span>Information request</span></label>
+              <label class="choice"><input type="radio" name="tipo" value="booking"><span>Booking</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Your details</legend>
+            <div class="field">
+              <label for="nome">Full name</label>
+              <input id="nome" name="nome" type="text" autocomplete="name" required>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="telefono">Phone <span class="hint">(optional)</span></label>
+                <input id="telefono" name="telefono" type="tel" autocomplete="tel">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Your course</legend>
+            <div class="field">
+              <label for="corso">Instrument, style or activity</label>
+              <select id="corso" name="corso" required>
+                <option value="">Select…</option>
+                <optgroup label="Singing &amp; Instruments">
+                  <option value="canto">Singing</option>
+                  <option value="tampura">Tampura</option>
+                  <option value="harmonium">Harmonium</option>
+                  <option value="sitar">Sitar</option>
+                  <option value="sarod">Sarod</option>
+                  <option value="bansuri">Bansuri</option>
+                  <option value="tabla">Tabla</option>
+                </optgroup>
+                <optgroup label="Styles (orientation / training)">
+                  <option value="classica">Indian classical music</option>
+                  <option value="prabhat">Prabhat Samgeet</option>
+                  <option value="rabindra">Rabindra Samgeet</option>
+                  <option value="nazrul">Nazrulgeeti</option>
+                  <option value="folk">Folk Indian music</option>
+                  <option value="spirituali">Spiritual songs (Baul, Bhajan, Mantra)</option>
+                </optgroup>
+                <optgroup label="Other">
+                  <option value="musicoterapia">Music therapy</option>
+                  <option value="altro">Not sure yet / other</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <div class="booking-only" hidden>
+              <div class="field">
+                <span class="label" id="livello-label">Level</span>
+                <div class="choice-group" role="radiogroup" aria-labelledby="livello-label">
+                  <label class="choice"><input type="radio" name="livello" value="principiante" data-required-when-booking="true"><span>1. Beginner</span></label>
+                  <label class="choice"><input type="radio" name="livello" value="intermedio" data-required-when-booking="true"><span>2. Intermediate</span></label>
+                  <label class="choice"><input type="radio" name="livello" value="avanzato" data-required-when-booking="true"><span>3. Advanced</span></label>
+                </div>
+              </div>
+            </div>
+
+            <div class="booking-only" hidden>
+              <p class="label" style="font-weight:600;margin-bottom:.35rem;">Package</p>
+              <div class="package-summary">
+                <div><strong>5</strong><span>Theory lessons</span></div>
+                <div><strong>5</strong><span>Practice lessons</span></div>
+              </div>
+            </div>
+
+            <div class="booking-only" hidden>
+              <div class="field">
+                <span class="label" id="modalita-label">Preferred mode</span>
+                <div class="choice-group" role="radiogroup" aria-labelledby="modalita-label">
+                  <label class="choice"><input type="radio" name="modalita" value="presenza"><span>In person</span></label>
+                  <label class="choice"><input type="radio" name="modalita" value="online"><span>Online</span></label>
+                  <label class="choice"><input type="radio" name="modalita" value="da-definire" checked><span>To be decided</span></label>
+                </div>
+              </div>
+            </div>
+
+            <div class="booking-only" hidden>
+              <div class="field">
+                <label for="disponibilita">Preferred days and times</label>
+                <input id="disponibilita" name="disponibilita" type="text" placeholder="e.g. Tuesday and Thursday afternoons">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="messaggio">Message</label>
+              <textarea id="messaggio" name="messaggio" placeholder="Tell me about your musical experience and what you would like to learn"></textarea>
+            </div>
+          </fieldset>
+
+          <label class="check">
+            <input type="checkbox" name="privacy" required>
+            <span>I consent to the processing of my personal data solely for the purpose of receiving a reply to this request.</span>
+          </label>
+
+          <div>
+            <button class="btn btn-primary" type="submit">Send request</button>
+          </div>
+
+          <p id="form-status" class="form-status" tabindex="-1" role="status" hidden>
+            Your email app is opening with the message already filled in. If it doesn't open, <a href="#">click here to send it</a>.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="../images/logo.svg" alt="" width="40" height="40">
+            <div><strong>Suromondal</strong><span>A Journey into the World of Music with Ratna Sarkar</span></div>
+          </div>
+        </div>
+        <nav aria-label="Footer navigation">
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="singing-and-instruments.html">Singing &amp; Instruments</a></li>
+            <li><a href="styles.html">Styles</a></li>
+            <li><a href="music-therapy.html">Music Therapy</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Language</h2>
+          <ul>
+            <li><a href="../contatti.html" hreflang="it" lang="it">Italiano</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" aria-current="true">English</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; <span data-year>2027</span> Suromondal — Ratna Sarkar. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

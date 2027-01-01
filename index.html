@@ -1,24 +1,189 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Suromondal - Viaggio nel mondo Musicale con Ratna Sarkar</title>
-<meta name="description" content="Lezioni di musica indiana su appuntamento con Ratna Sarkar: canto, strumenti, stili e Raga.">
-<link rel="icon" href="img/logo.svg">
-<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suromondal — Viaggio nel mondo Musicale con Ratna Sarkar</title>
+  <meta name="description" content="Lezioni di musica indiana su appuntamento con Ratna Sarkar: canto, Tampura, Harmonium, Sitar, Sarod, Bansuri, Tabla, stili tradizionali e musicoterapia con i Raga.">
+  <meta name="theme-color" content="#1e2a5e">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="it" href="index.html">
+  <link rel="alternate" hreflang="en" href="en/index.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mukta:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header>
-  <a class="brand" href="#home"><img src="img/logo.svg" alt="" width="48" height="48">Suromondal</a>
-  <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
-  <nav id="nav"></nav>
-  <button id="lang"></button>
-</header>
-<main id="app"></main>
-<footer>Suromondal · Ratna Sarkar</footer>
-<noscript>Attivare JavaScript. / Please enable JavaScript.</noscript>
-<script src="script.js"></script>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="" width="44" height="44">
+        <span class="brand-text"><span class="brand-name">Suromondal</span><span class="brand-tag">con Ratna Sarkar</span></span>
+      </a>
+      <div class="header-actions">
+        <nav id="site-nav" class="nav" aria-label="Navigazione principale">
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="canto-e-strumenti.html">Canto e strumenti</a></li>
+            <li><a href="stili.html">Stili</a></li>
+            <li><a href="musicoterapia.html">Musicoterapia</a></li>
+            <li><a href="galleria.html">Galleria</a></li>
+            <li><a href="contatti.html">Contatti</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Lingua">
+          <span aria-current="true">IT</span>
+          <a href="en/index.html" hreflang="en" lang="en" aria-label="English version">EN</a>
+        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow reveal">Lezioni di musica indiana su appuntamento</p>
+          <h1 class="hero-title reveal reveal-2">Suromondal</h1>
+          <p class="hero-sub reveal reveal-3">Viaggio nel mondo Musicale con <em>Ratna Sarkar</em></p>
+          <p class="lead reveal reveal-3">
+            <em lang="bn">Sur</em> è la nota, <em lang="bn">mondal</em> è il cerchio: un cerchio di suoni in cui imparare il canto,
+            gli strumenti e gli stili della tradizione indiana, dalla teoria dei Raga alla pratica quotidiana.
+          </p>
+          <div class="hero-actions reveal reveal-4">
+            <a class="btn btn-primary" href="contatti.html">Prenota una lezione</a>
+            <a class="btn btn-ghost" href="canto-e-strumenti.html">Scopri i percorsi</a>
+          </div>
+        </div>
+        <figure class="hero-media reveal reveal-3">
+          <div class="arch">
+            <img src="images/ratna-ritratto.jpg" alt="Ratna Sarkar sorride seduta all'harmonium, in sari arancio, davanti a una parete di foglie verdi" width="1024" height="768" fetchpriority="high">
+          </div>
+          <figcaption class="hero-caption">Ratna Sarkar all'harmonium</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-soft" aria-labelledby="chi-sono">
+      <div class="container about-grid">
+        <div class="photo-strip">
+          <figure>
+            <div class="arch"><img src="images/ratna-canto.jpg" alt="Ratna Sarkar canta al microfono in sari bianco e rosso durante una presentazione" width="576" height="1280" loading="lazy"></div>
+            <figcaption>Canto e racconto</figcaption>
+          </figure>
+          <figure>
+            <div class="arch"><img src="images/ratna-palco-intervento.jpg" alt="Ratna Sarkar interviene sul palco di un teatro accanto a due presentatori" width="721" height="1280" loading="lazy"></div>
+            <figcaption>Sul palco</figcaption>
+          </figure>
+        </div>
+        <div class="about-text">
+          <p class="eyebrow">Chi sono</p>
+          <h2 id="chi-sono">Ratna Sarkar</h2>
+          <p class="lead">Cantante, musicista e insegnante di musica indiana.</p>
+          <p>
+            Porto in Italia la tradizione musicale dell'India, e in particolare del Bengala, attraverso concerti,
+            incontri culturali e lezioni individuali. Insegno il canto e gli strumenti della musica Hindustani,
+            il repertorio di Rabindranath Tagore, di Kazi Nazrul Islam e di Prabhat Ranjan Sarkar, la musica popolare
+            e i canti spirituali.
+          </p>
+          <p>
+            Ogni lezione unisce <strong>Teoria</strong> e <strong>Pratica</strong>: capire le note, i Raga e i Tala
+            per poi farli vivere con la voce e con lo strumento. Il percorso si costruisce insieme,
+            su appuntamento, in base al livello e ai desideri di chi studia.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="percorsi">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Percorsi</p>
+          <h2 id="percorsi">Tre strade per entrare nel cerchio</h2>
+          <p class="muted">Ogni percorso è disponibile per principianti, livello intermedio e avanzato.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Canto e strumenti</h3>
+            <p>Voce, Tampura, Harmonium, Sitar, Sarod, Bansuri e Tabla: teoria e pratica dello strumento, passo dopo passo.</p>
+            <a class="card-link" href="canto-e-strumenti.html">Vedi strumenti e livelli &rarr;</a>
+          </article>
+          <article class="card">
+            <h3>Stili</h3>
+            <p>Dalla musica classica indiana ai canti di Tagore e Nazrul, dal folk ai Bhajan e Mantra: un orientamento su misura.</p>
+            <a class="card-link" href="stili.html">Scopri i sei stili &rarr;</a>
+          </article>
+          <article class="card">
+            <h3>Musicoterapia</h3>
+            <p>L'effetto psicofisico delle note e dei Raga nelle diverse ore del giorno e della notte, e il potere dei Mantra.</p>
+            <a class="card-link" href="musicoterapia.html">Approfondisci &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="come-funziona">
+      <div class="container about-grid">
+        <div class="about-text">
+          <p class="eyebrow">Come funziona</p>
+          <h2 id="come-funziona">Lezioni su appuntamento</h2>
+          <p>
+            Scegli lo strumento o lo stile che ti interessa e il tuo livello di partenza. Il pacchetto base prevede
+            <strong>5 lezioni di Teoria e 5 lezioni di Pratica</strong>, da calendarizzare insieme.
+          </p>
+          <p>
+            Non sai da dove cominciare? Scrivimi: una prima conversazione serve proprio a capire quale strada
+            è più adatta a te.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="contatti.html">Richiedi informazioni</a>
+          </div>
+        </div>
+        <figure class="wide-photo">
+          <img src="images/ratna-harmonium-concerto.jpg" alt="Ratna Sarkar suona l'harmonium all'aperto davanti a un pubblico seduto sotto un pergolato" width="1024" height="682" loading="lazy">
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="images/logo.svg" alt="" width="40" height="40">
+            <div><strong>Suromondal</strong><span>Viaggio nel mondo Musicale con Ratna Sarkar</span></div>
+          </div>
+        </div>
+        <nav aria-label="Navigazione nel piè di pagina">
+          <h2>Pagine</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="canto-e-strumenti.html">Canto e strumenti</a></li>
+            <li><a href="stili.html">Stili</a></li>
+            <li><a href="musicoterapia.html">Musicoterapia</a></li>
+            <li><a href="galleria.html">Galleria</a></li>
+            <li><a href="contatti.html">Contatti</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Lingua</h2>
+          <ul>
+            <li><a href="index.html" aria-current="true">Italiano</a></li>
+            <li><a href="en/index.html" hreflang="en" lang="en">English</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; <span data-year>2027</span> Suromondal — Ratna Sarkar. Tutti i diritti riservati.</p>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
